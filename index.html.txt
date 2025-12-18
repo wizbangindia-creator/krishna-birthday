@@ -1,0 +1,144 @@
+<!DOCTYPE html><html lang="en">
+<head>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Krishna's Birthday Countdown 🎉</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4, #fbc2eb, #a18cd1);
+  background-size: 400% 400%;
+  animation: gradient 10s ease infinite;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+@keyframes gradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.card {
+  background: rgba(255,255,255,0.92);
+  border-radius: 24px;
+  padding: 30px 25px;
+  max-width: 420px;
+  width: 90%;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+h1 span { color: #ff4d6d; }
+p { margin: 12px 0 20px; color: #555; }
+
+.photos img {
+photo1.jpg
+photo2.jpg
+  width: 100%;
+  border-radius: 18px;
+  margin-bottom: 12px;
+}
+
+.countdown {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.time-box {
+  background: #fff;
+  border-radius: 14px;
+  padding: 12px 8px;
+  min-width: 65px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.time-box h2 { font-size: 24px; color: #ff4d6d; }
+.time-box span { font-size: 11px; color: #777; }
+
+button {
+  margin-top: 15px;
+  background: #ff4d6d;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.popup {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+
+.popup-content {
+  background: #fff;
+  padding: 25px;
+  border-radius: 20px;
+  max-width: 350px;
+  text-align: center;
+}
+
+.popup-content h2 { color: #ff4d6d; margin-bottom: 10px; }
+
+  </style>
+</head>
+<body><audio autoplay loop>
+  <source src="perfect.mp3" type="audio/mpeg">
+</audio><div class="card">
+  <h1>Counting down to <span>Krishna's</span><br> special day 🎂</h1>
+  <p>Happy Birthday moteee ♥️</p>  <div class="photos">
+    <img src="photo1.jpg" alt="Us Together" />
+    <img src="photo2.jpg" alt="Gym Memory" />
+  </div>  <div class="countdown">
+    <div class="time-box"><h2 id="days">00</h2><span>Days</span></div>
+    <div class="time-box"><h2 id="hours">00</h2><span>Hours</span></div>
+    <div class="time-box"><h2 id="minutes">00</h2><span>Minutes</span></div>
+    <div class="time-box"><h2 id="seconds">00</h2><span>Seconds</span></div>
+  </div><button onclick="openLove()">💌 Open Love Letter</button>
+
+</div><div class="popup" id="popup">
+  <div class="popup-content">
+    <h2>My Love ❤️</h2>
+    <p>
+      From laughs to silence, from chaos to calm —
+      you are my favourite place.
+      Happy Birthday Krishna, my person, my home.
+    </p>
+    <button onclick="closeLove()">Close</button>
+  </div>
+</div><script>
+  const targetDate = new Date("December 21, 2025 00:00:00").getTime();
+
+  setInterval(() => {
+    const now = new Date().getTime();
+    const diff = targetDate - now;
+
+    document.getElementById('days').innerText = Math.floor(diff / (1000 * 60 * 60 * 24));
+    document.getElementById('hours').innerText = Math.floor((diff / (1000 * 60 * 60)) % 24);
+    document.getElementById('minutes').innerText = Math.floor((diff / (1000 * 60)) % 60);
+    document.getElementById('seconds').innerText = Math.floor((diff / 1000) % 60);
+  }, 1000);
+
+  function openLove() {
+    document.getElementById('popup').style.display = 'flex';
+  }
+
+  function closeLove() {
+    document.getElementById('popup').style.display = 'none';
+perfect.mp3
+  }
+</script></body>
+</html>
